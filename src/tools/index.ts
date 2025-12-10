@@ -15,6 +15,9 @@ import {
   getNews,
   getAnalystEstimates,
   getSegmentedRevenues,
+  buyStock,
+  sellStock,
+  getRobinhoodPortfolio,
 } from './finance/index.js';
 import { searchGoogleNews } from './search/index.js';
 
@@ -35,6 +38,9 @@ export const TOOLS: StructuredToolInterface[] = [
   getAnalystEstimates,
   getSegmentedRevenues,
   searchGoogleNews,
+  buyStock,
+  sellStock,
+  getRobinhoodPortfolio,
 ];
 
 export {
@@ -54,5 +60,7 @@ export {
   getAnalystEstimates,
   getSegmentedRevenues,
   searchGoogleNews,
+  buyStock,
+  sellStock,
+  getRobinhoodPortfolio,
 };
-
