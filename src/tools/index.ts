@@ -17,8 +17,10 @@ import {
   getSegmentedRevenues,
 } from './finance/index.js';
 import { searchGoogleNews } from './search/index.js';
+import { robinhoodTools } from './robinhood/index.js';
 
 export const TOOLS: StructuredToolInterface[] = [
+  ...robinhoodTools,
   getIncomeStatements,
   getBalanceSheets,
   getCashFlowStatements,
@@ -38,6 +40,7 @@ export const TOOLS: StructuredToolInterface[] = [
 ];
 
 export {
+  robinhoodTools,
   getIncomeStatements,
   getBalanceSheets,
   getCashFlowStatements,
